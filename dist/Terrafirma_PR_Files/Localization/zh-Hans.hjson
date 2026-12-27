@@ -1,0 +1,420 @@
+Mods: {
+	Terrafirma: {
+		Keybinds: {
+			BlockKey.DisplayName: 格挡键
+			"First Skill.DisplayName": 第一技能
+			"Second Skill.DisplayName": 第二技能
+			"Third Skill.DisplayName": 第三技能
+			"Fourth Skill.DisplayName": 第四技能
+			"Open Skillbook.DisplayName": 打开技能书
+		}
+
+		Buffs: {
+			CatBastUpgrade: 防御提高7点
+			CampfireUpgrade: 生命再生速度提高
+			HeartLampUpgrade: 生命再生速度大幅提高
+			StarInBottleUpgrade: 魔力再生速度大幅提高
+			SunflowerUpgrade: 移动速度大幅提高，且怪物生成率降低
+
+			Shattered: {
+				DisplayName: 破防
+				Description: 无法进行格挡！
+			}
+
+			Stunned: {
+				DisplayName: 眩晕
+				Description: 陷入眩晕，无法行动
+			}
+
+			Flightless: {
+				DisplayName: 禁飞
+				Description: 双翼受阻，无法飞行
+			}
+
+			FocusStrikeBuff: {
+				DisplayName: 聚气一击
+				Description: 下一次攻击必定暴击并无视护甲
+			}
+
+			CleanseBuff: {
+				DisplayName: 净化
+				Description: 对大多数减益免疫
+			}
+
+			Bloodlust: {
+				DisplayName: 嗜血
+				Description: 陷入狂热嗜血状态
+			}
+
+			Frozen: {
+				DisplayName: 冰冻
+				Description: 身体被冻结，无法移动
+			}
+		}
+
+		Projectiles: {
+			SlimeStab.DisplayName: 史莱姆突刺
+			LanceProj.DisplayName: 骑枪突刺
+			LavaSlimeSpike.DisplayName: 熔岩史莱姆尖刺
+		}
+
+		Configs: {
+			ClientConfig: {
+				DisplayName: 客户端配置
+
+				EnableScreenshake: {
+					Label: 启用屏幕震动
+					Tooltip: ""
+				}
+
+				EnableMusicReplacements: {
+					Label: 启用音乐替换
+					Tooltip: ""
+				}
+
+				EnableAmbientParticles: {
+					Label: 启用环境粒子效果
+					Tooltip: ""
+				}
+
+				UnparryableColor: {
+					Label: 不可格挡攻击提示颜色
+					Tooltip: 用于高亮显示不可格挡攻击的提示颜色。
+				}
+			}
+
+			Headers: {
+				Accessibility: 辅助功能
+				CombatModule: 战斗大修
+				Preferences: 偏好与音乐替换设置
+			}
+
+			ServerConfig: {
+				DisplayName: 服务端配置
+
+				CombatPage: {
+					Label: 战斗大修
+					Tooltip: ""
+				}
+			}
+
+			CombatModule: {
+				Tooltip: ""
+
+				CombatReworkEnabled: {
+					Label: 启用战斗大修
+					Tooltip: ""
+				}
+
+				NPCPrefixes: {
+					Label: 敌怪词缀
+					Tooltip: ""
+				}
+			}
+
+			WorldgenModule: {
+				Tooltip: ""
+
+				WorldgenChanges: {
+					Label: 世界生成改动
+					Tooltip: ""
+				}
+			}
+		}
+
+		Items: {
+			SmoothStone: {
+				DisplayName: 平滑石块
+				Tooltip: ""
+			}
+
+			GlowingMushroomCap: {
+				DisplayName: 发光蘑菇菌盖
+				Tooltip: 最大魔力提高40
+			}
+
+			MushroomCap: {
+				DisplayName: 蘑菇菌盖
+				Tooltip: 最大生命提高25
+			}
+
+			SunflowerPin: {
+				DisplayName: 向日葵胸针
+				Tooltip: 让你满怀喜悦！
+			}
+
+			SmoothStoneWallItem: {
+				DisplayName: 平滑石墙
+				Tooltip: ""
+			}
+
+			RepairKit: {
+				DisplayName: 修补工具包
+				Tooltip: 在背包中将其拖至带有负面词缀的物品上并右键点击即可重铸
+			}
+
+			Shield: {
+				DisplayName: 盾牌
+				Tooltip: 击退抗性提高35%
+				TooltipCombatRework: 格挡伤害提高6点
+			}
+
+			WindCharm: {
+				DisplayName: 风之护符
+				Tooltip: 减缓你在空中的减速幅度
+			}
+
+			Lance: {
+				DisplayName: 骑枪
+				Tooltip: 积蓄冲势以提高攻击威力
+			}
+
+			MusicBoxAltHellItem: {
+				DisplayName: 八音盒（异界地狱）
+				Tooltip: 由 Ennway 倾情献乐！
+			}
+
+			MusicBoxMeteorItem: {
+				DisplayName: 八音盒（陨石）
+				Tooltip: 由 Ennway 倾情献乐！
+			}
+
+			PottedCorruptBamboo: {
+				DisplayName: 盆栽腐化竹
+				Tooltip: ""
+			}
+
+			PottedCorruptCedar: {
+				DisplayName: 盆栽腐化雪松
+				Tooltip: ""
+			}
+
+			PottedCorruptPalm: {
+				DisplayName: 盆栽腐化棕榈
+				Tooltip: ""
+			}
+
+			PottedCorruptTree: {
+				DisplayName: 盆栽腐化树
+				Tooltip: ""
+			}
+
+			PottedCrimsonBamboo: {
+				DisplayName: 盆栽猩红竹
+				Tooltip: ""
+			}
+
+			PottedCrimsonCedar: {
+				DisplayName: 盆栽猩红雪松
+				Tooltip: ""
+			}
+
+			PottedCrimsonPalm: {
+				DisplayName: 盆栽猩红棕榈
+				Tooltip: ""
+			}
+
+			PottedCrimsonTree: {
+				DisplayName: 盆栽猩红树
+				Tooltip: ""
+			}
+
+			DemoniteCrystalMedium: {
+				DisplayName: 中型魔矿水晶
+				Tooltip: "‘脉动着黑暗能量’"
+			}
+
+			DemoniteCrystalLarge: {
+				DisplayName: 大型魔矿水晶
+				Tooltip: "‘脉动着黑暗能量’"
+			}
+
+			CrimtaneGrowthLarge: {
+				DisplayName: 大型猩红矿簇
+				Tooltip: ""
+			}
+
+			DemoniteCrystalSmall: {
+				DisplayName: 小型魔矿水晶
+				Tooltip: "‘脉动着黑暗能量’"
+			}
+
+			SpellScrollCleanse: {
+				DisplayName: 法术卷轴（净化）
+				Tooltip: ""
+			}
+
+			SpellScrollFocusStrike: {
+				DisplayName: 法术卷轴（聚气一击）
+				Tooltip: ""
+			}
+
+			SpellScrollGroundSlam: {
+				DisplayName: 法术卷轴（震地猛击）
+				Tooltip: ""
+			}
+
+			SkillResetter: {
+				DisplayName: 技能重置器
+				Tooltip: ""
+			}
+
+			CueCards: {
+				DisplayName: 提示手卡
+				Tooltip: 技能施法时间缩短20%
+			}
+
+			MysticHourglass: {
+				DisplayName: 秘法沙漏
+				Tooltip: 技能冷却时间缩短10%
+			}
+
+			SpringBoots: {
+				DisplayName: 弹簧靴
+				Tooltip: 连续跳跃以不断积蓄跳跃高度与移动速度
+			}
+
+			LeatherChestplate: {
+				DisplayName: 皮革胸甲
+				SetBonus: 定点环境增益效果得到强化
+				Tooltip: 近战伤害提高7%
+			}
+
+			LeatherPants: {
+				DisplayName: 皮革护腿
+				Tooltip: 移动速度提高10%
+			}
+
+			SkillLearner: {
+				DisplayName: 技能学习器
+				Tooltip: ""
+			}
+
+			SkillUnlearner: {
+				DisplayName: 技能遗忘器
+				Tooltip: ""
+			}
+
+			SkillSlotChanger: {
+				DisplayName: 技能槽切换器
+				Tooltip: ""
+			}
+
+			SapphireWard: {
+				DisplayName: 蓝玉护界
+				Tooltip: 防御对反射弹幕的减伤效果提高50%
+			}
+		}
+
+		VanillaSetBonus: {
+			Lead:
+				'''
+				+3防御
+				33%几率不消耗弹药
+				攻击有几率使敌怪中毒
+				'''
+			Silver:
+				'''
+				+3防御
+				减益持续时间减半
+				'''
+			Tungsten:
+				'''
+				+3防御
+				+10%击退
+				近战武器尺寸增大20%
+				'''
+			Gold:
+				'''
+				+3防御
+				击杀敌怪会掉落更多钱币
+				'''
+		}
+
+		VanillaItemTooltips: {
+			AnkhCharm: 减益持续时间缩短50%
+			LivingFireBlock: 穿过此处的箭矢会被点燃
+			SilverChainmail: 近战速度提高5%
+			SilverGreaves: 移动速度提高5%
+		}
+
+		Prefixes: {
+			Healthy.DisplayName: 康健
+			Hearty.DisplayName: 旺盛
+			OK.DisplayName: 尚可
+			Stoic.DisplayName: 坚毅
+			Tense.DisplayName: 蓄势
+		}
+
+		Misc: {
+			MaxTensionPrefix: "{0}最大气势"
+			MaxLifePrefix: "{0}最大生命"
+			LifeRegenPrefix: "{0}生命再生"
+		}
+
+		WorldGen.RandomDecorationsMessage: 正在生成杂项装饰物
+
+		Skills: {
+			Misc.OpenMenuButton: 打开技能菜单
+
+			Tooltips: {
+				SkillScroll: 习得“{0}”技能
+				ManaCost: 消耗{0}魔力
+				TensionCost: 消耗{0}气势
+				Cooldown: "{0}秒冷却时间"
+				CastTime: "{0}秒施法时间"
+			}
+
+			Cleanse: {
+				DisplayName: 净化
+				Tooltip: 为你和附近的玩家赋予增益，在{0}秒内对减益免疫。
+			}
+
+			FocusStrike: {
+				DisplayName: 聚气一击
+				Tooltip: 使你的下一次攻击必定暴击，造成500%伤害并无视护甲
+			}
+
+			GroundSlam: {
+				DisplayName: 震地猛击
+				Tooltip:
+					'''
+					猛砸地面，对范围内造成{0}至{1}点近战暴击伤害。
+					下落途中或被冲击波命中的敌怪将被眩晕3秒。
+					'''
+			}
+
+			TestSkill: {
+				DisplayName: 测试技能
+				Tooltip: ""
+			}
+
+			TestSkill2: {
+				DisplayName: 测试技能2
+				Tooltip: ""
+			}
+
+			TestSkill3: {
+				DisplayName: 测试技能3
+				Tooltip: ""
+			}
+
+			TestSkill4: {
+				DisplayName: 测试技能4
+				Tooltip: ""
+			}
+		}
+
+		EnemyPrefix: {
+			Bulky.DisplayName: 壮硕
+			Jacked.DisplayName: 魁梧
+			Scrawny.DisplayName: 干瘪
+			Speedy.DisplayName: 迅捷
+			Tiny.DisplayName: 微小
+			Weak.DisplayName: 虚弱
+			Elite.DisplayName: 精英
+			Angry.DisplayName: 暴怒
+			Slow.DisplayName: 迟缓
+		}
+	}
+}

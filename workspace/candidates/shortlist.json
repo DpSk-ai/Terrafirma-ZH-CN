@@ -1,0 +1,134 @@
+{
+  "selected": {
+    "full_name": "The-Terrafirma-Team/Terrafirma",
+    "html_url": "https://github.com/The-Terrafirma-Team/Terrafirma",
+    "default_branch": "main",
+    "stars": 15,
+    "pushed_at": "2026-02-21T15:16:14Z",
+    "repo_description": "Content mod for TmodLoader 1.4.4",
+    "internal_name": "Terrafirma",
+    "display_name": "Terrafirma",
+    "author": "JonaBlackstar, Fred",
+    "version": "0.1",
+    "has_description_txt": true,
+    "en_files": [
+      "Localization/en-US.hjson"
+    ],
+    "total_leaves": 171,
+    "non_empty_leaves": 140,
+    "tagged_leaves": 10,
+    "score": 103.37
+  },
+  "shortlist": [
+    {
+      "full_name": "The-Terrafirma-Team/Terrafirma",
+      "html_url": "https://github.com/The-Terrafirma-Team/Terrafirma",
+      "default_branch": "main",
+      "stars": 15,
+      "pushed_at": "2026-02-21T15:16:14Z",
+      "repo_description": "Content mod for TmodLoader 1.4.4",
+      "internal_name": "Terrafirma",
+      "display_name": "Terrafirma",
+      "author": "JonaBlackstar, Fred",
+      "version": "0.1",
+      "has_description_txt": true,
+      "en_files": [
+        "Localization/en-US.hjson"
+      ],
+      "total_leaves": 171,
+      "non_empty_leaves": 140,
+      "tagged_leaves": 10,
+      "score": 103.37
+    },
+    {
+      "full_name": "Ilemni/OriMod",
+      "html_url": "https://github.com/Ilemni/OriMod",
+      "default_branch": "master",
+      "stars": 10,
+      "pushed_at": "2025-04-07T08:08:16Z",
+      "repo_description": "Arrival of the Blind Forest, a Terraria mod that introduces the Ori franchise",
+      "internal_name": "OriMod",
+      "display_name": "Arrival Of The Blind Forest",
+      "author": "Fro Zen, TwiliChaos",
+      "version": "3.2.2.0",
+      "has_description_txt": true,
+      "en_files": [
+        "Localization/en-US.hjson"
+      ],
+      "total_leaves": 201,
+      "non_empty_leaves": 201,
+      "tagged_leaves": 81,
+      "score": 95.0
+    },
+    {
+      "full_name": "NotLe0n/BetterChests",
+      "html_url": "https://github.com/NotLe0n/BetterChests",
+      "default_branch": "1.4.4",
+      "stars": 7,
+      "pushed_at": "2025-05-23T14:03:31Z",
+      "repo_description": "This is a Terraria mod which adds more sorting options for chests",
+      "internal_name": "BetterChests",
+      "display_name": "Better Chests",
+      "author": "NotLe0n",
+      "version": "10.1.1",
+      "has_description_txt": true,
+      "en_files": [
+        "Localization/en-US_Mods.BetterChests.hjson"
+      ],
+      "total_leaves": 47,
+      "non_empty_leaves": 47,
+      "tagged_leaves": 1,
+      "score": 77.0
+    },
+    {
+      "full_name": "WoodStuff/Eggpack",
+      "html_url": "https://github.com/WoodStuff/Eggpack",
+      "default_branch": "master",
+      "stars": 5,
+      "pushed_at": "2026-02-24T17:38:25Z",
+      "repo_description": "the terraria mod",
+      "internal_name": "Eggpack",
+      "display_name": "The Eggpack",
+      "author": "nirmoll",
+      "version": "0.1",
+      "has_description_txt": true,
+      "en_files": [
+        "Localization/en-US_Mods.eggpack.hjson"
+      ],
+      "total_leaves": 163,
+      "non_empty_leaves": 141,
+      "tagged_leaves": 1,
+      "score": 76.3
+    },
+    {
+      "full_name": "AgroV2/DivineRoot",
+      "html_url": "https://github.com/AgroV2/DivineRoot",
+      "default_branch": "main",
+      "stars": 4,
+      "pushed_at": "2026-12-21T13:51:33Z",
+      "repo_description": "prikolno",
+      "internal_name": "DivineRoot",
+      "display_name": "DivineRoot",
+      "author": "zlodeykapass",
+      "version": "0.1",
+      "has_description_txt": true,
+      "en_files": [
+        "Localization/en-US_Mods.DivineRoot.Biomes.hjson",
+        "Localization/en-US_Mods.DivineRoot.Buffs.hjson",
+        "Localization/en-US_Mods.DivineRoot.Configs.hjson",
+        "Localization/en-US_Mods.DivineRoot.Items.Weapons.General.hjson",
+        "Localization/en-US_Mods.DivineRoot.Items.Weapons.Hidd.hjson",
+        "Localization/en-US_Mods.DivineRoot.Items.hjson",
+        "Localization/en-US_Mods.DivineRoot.NPCs.hjson",
+        "Localization/en-US_Mods.DivineRoot.Projectiles.hjson",
+        "Localization/en-US_Mods.DivineRoot.Quests.hjson",
+        "Localization/en-US_Mods.DivineRoot.Tiles.hjson",
+        "Localization/en-US_Mods.test.hjson"
+      ],
+      "total_leaves": 297,
+      "non_empty_leaves": 257,
+      "tagged_leaves": 7,
+      "score": 75.81
+    }
+  ]
+}

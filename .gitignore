@@ -1,0 +1,24 @@
+# Python virtual environments & caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+
+# Upstream raw mod files (strict copyright protection - NEVER commit)
+workspace/raw_mods/
+
+# Packaged release archives (attached to GitHub Releases)
+dist/*.zip
+
+# OS & editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,5 @@
+displayName = Terrafirma 简体中文汉化
+author = YourName
+version = 1.0.0
+modReferences = Terrafirma
+side = Client
